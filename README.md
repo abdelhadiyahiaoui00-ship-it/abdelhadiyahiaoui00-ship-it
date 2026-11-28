@@ -6,8 +6,8 @@
 
 C#/.NET · Python/FastAPI · SQL & NoSQL · RAG systems
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-1f2328?style=flat-square&logo=gmail&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelhadi-yahiaoui-21019935a)
+[![Email](https://img.shields.io/badge/abdelhadiyahiaoui00@gmail.com-1f2328?style=flat-square&logo=gmail&logoColor=white)](mailto:abdelhadiyahiaoui00@gmail.com)
 [![Location](https://img.shields.io/badge/Algeria-1f2328?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 </div>
@@ -18,6 +18,7 @@ C#/.NET · Python/FastAPI · SQL & NoSQL · RAG systems
 
 I build backends that stay maintainable: clear domain models, layered architecture, and code that follows **SOLID** instead of fighting it. On the ML side I work end to end — from data preparation to retrieval-augmented systems that put a real interface on top of a model.
 
+- 🎓 **4th-year Computer Science student at ESI SBA** — AISD, architecture and engineering of distributed systems
 - 🧱 **Backend engineering** — REST APIs, authentication flows, validation, error handling, and persistence done properly
 - 🏛️ **System design** — caching, indexing, pagination, rate limiting, idempotency, and the trade-offs behind each choice
 - 🧩 **Design that scales with the team** — SOLID, design patterns, dependency injection, clean separation of layers
