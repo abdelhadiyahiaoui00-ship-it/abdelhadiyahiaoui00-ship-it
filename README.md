@@ -88,9 +88,9 @@ I build backends that stay maintainable: clear domain models, layered architectu
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [**Private-School-Platform**](https://github.com/abdelhadiyahiaoui00-ship-it/Private-School-Platfrom) | Python · SQL | Backend for a private school: students, classes and administrative records over a relational domain model. |
+| [**Private-School-Platform**](https://github.com/abdelhadiyahiaoui00-ship-it/Private-School-Platfrom) | FastAPI · SQLAlchemy · Alembic | **Modular monolith backend**: async SQLAlchemy models, repository and service layers, Alembic migrations, and one self-contained module per feature. |
 | [**S-ismicRisk**](https://github.com/abdelhadiyahiaoui00-ship-it/S-ismicRisk) | Python · Pandas | Data pipeline for seismic risk assessment — ingestion, cleaning and risk scoring across earthquake datasets. |
-| [**simple-linreg**](https://github.com/abdelhadiyahiaoui00-ship-it/simple-linreg) | Python · NumPy | Linear regression from scratch: gradient descent, vectorized math, evaluation — the mechanics behind the libraries. |
+| [**simple-linreg**](https://github.com/abdelhadiyahiaoui00-ship-it/simple-linreg) | Python · NumPy · PyPI | Linear regression from scratch, packaged and installable: `fit`/`predict`, R², slope, intercept and standard error. |
 | [**Full-Bank-System**](https://github.com/abdelhadiyahiaoui00-ship-it/Full-Bank-System) | C++ · OOP | Banking system built on inheritance, polymorphism and encapsulation, with persistent client records. |
 | [**Contact-Management-System**](https://github.com/abdelhadiyahiaoui00-ship-it/Contact-Management-System) | C# · ADO.NET · SQL Server | Layered CRUD application: parameterized queries, search, and clean data-access separation. |
 
@@ -107,7 +107,7 @@ I build backends that stay maintainable: clear domain models, layered architectu
 
 ## Currently
 
-- 🚀 Shipping **FastAPI** services with typed schemas, dependency injection and proper test coverage
+- 🚀 Hardening the school platform: typed FastAPI modules, auth, background jobs, and real test coverage
 - 📚 Building **RAG applications**: chunking strategies, embeddings, vector search, and evaluation of retrieval quality
 - 🗄️ Going deeper on **distributed data** — Cassandra partitioning, MongoDB aggregation pipelines, query plans in SQL
 - 🐳 Adding **Docker** and CI to everything I ship
@@ -127,6 +127,6 @@ I build backends that stay maintainable: clear domain models, layered architectu
 
 **Open to backend and ML engineering internships and junior roles.**
 
-[![Get in touch](https://img.shields.io/badge/Get_in_touch-1f2328?style=for-the-badge&logo=minutemailer&logoColor=white)](#)
+[![Get in touch](https://img.shields.io/badge/Get_in_touch-1f2328?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:abdelhadiyahiaoui00@gmail.com)
 
 </div>
