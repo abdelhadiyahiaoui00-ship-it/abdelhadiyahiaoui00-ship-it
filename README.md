@@ -1,8 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:312E81,100:0E7490&height=190&section=header&text=Abdelhadi%20Yahiaoui&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Backend%20%26%20ML%20Engineer&descSize=16&descAlignY=62&animation=fadeIn" alt="Abdelhadi Yahiaoui" />
+<img width="100%" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/main/assets/banner.svg" alt="Abdelhadi Yahiaoui — Backend &amp; ML Engineer" />
 
 <div align="center">
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=22D3EE&center=true&vCenter=true&width=760&height=45&lines=Backend+engineer+%E2%80%94+C%23%2F.NET+%26+Python%2FFastAPI;ML+engineer+%E2%80%94+RAG+%26+retrieval+systems;4th-year+AI+%26+Data+Science+%40+ESI+SBA;SOLID+%C2%B7+design+patterns+%C2%B7+system+design" alt="Backend and ML engineer" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelhadi-yahiaoui-21019935a)
 [![Email](https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdelhadiyahiaoui00@gmail.com)
@@ -96,11 +94,20 @@ I build backends that stay maintainable — clear domain models, layered archite
 
 <div align="center">
 
+<img width="92%" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/main/profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
+
+<details>
+<summary><b>Contribution snake</b></summary>
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/output/github-contribution-grid-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/output/github-contribution-grid-snake.svg" />
 </picture>
+
+</details>
 
 </div>
 

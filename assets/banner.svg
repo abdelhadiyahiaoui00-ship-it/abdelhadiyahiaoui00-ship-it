@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">Abdelhadi Yahiaoui — Backend &amp; ML Engineer</title>
+  <desc id="dsc">Animated banner. A terminal types a short session while a neural network graph pulses and data packets travel along its edges.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="55%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#0B1224"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DDE3FF"/>
+      <stop offset="45%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A5B4FC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <filter id="glow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="card">
+      <rect x="1" y="1" width="1198" height="338" rx="20"/>
+    </clipPath>
+    <clipPath id="term">
+      <rect x="56" y="128" width="520" height="186" rx="12"/>
+    </clipPath>
+
+    <style>
+      @keyframes lineIn {
+        0%   { opacity: 0 }
+        5%   { opacity: 1 }
+        70%  { opacity: 1 }
+        78%  { opacity: 0 }
+        100% { opacity: 0 }
+      }
+      @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+      @keyframes dash { to { stroke-dashoffset: -48 } }
+
+      .ln { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+            font-size: 12.5px; opacity: 1; animation: lineIn 15s infinite; }
+      .l1 { animation-delay: 0s }
+      .l2 { animation-delay: 0.55s }
+      .l3 { animation-delay: 1.10s }
+      .l4 { animation-delay: 1.65s }
+      .l5 { animation-delay: 2.20s }
+      .l6 { animation-delay: 2.75s }
+      .blink { animation: blink 1.1s steps(1) infinite }
+      .gAB path, .gBC path {
+        fill: none; stroke: #5A6A8C; stroke-width: 1.15;
+        stroke-dasharray: 3 8; animation: dash 2.8s linear infinite;
+      }
+      .gBC path { animation-duration: 2s; animation-delay: -0.6s; stroke: #4A5878 }
+      .link path { fill: none; stroke: #3D4A66; stroke-width: 1.2; stroke-dasharray: 2 7; animation: dash 3.2s linear infinite }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect x="1" y="1" width="1198" height="338" fill="url(#bg)"/>
+    <rect x="1" y="1" width="1198" height="338" fill="url(#grid)"/>
+
+    <circle cx="180" cy="40" r="200" fill="url(#halo)" filter="url(#blur)" opacity="0.75">
+      <animate attributeName="cx" values="180;260;180" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0.9;0.55" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="300" r="220" fill="url(#halo)" filter="url(#blur)" opacity="0.6">
+      <animate attributeName="cy" values="300;250;300" dur="17s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.85;0.45" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <g fill="#22D3EE">
+      <circle cx="330" cy="70" r="1.6" opacity="0.5"><animate attributeName="cy" values="70;52;70" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.7;0.15" dur="5.5s" repeatCount="indefinite"/></circle>
+      <circle cx="470" cy="250" r="1.4" opacity="0.4"><animate attributeName="cy" values="250;232;250" dur="13s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.6;0.1" dur="6.5s" repeatCount="indefinite"/></circle>
+      <circle cx="612" cy="120" r="1.5" opacity="0.4"><animate attributeName="cy" values="120;104;120" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.65;0.12" dur="4.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1152" cy="150" r="1.6" opacity="0.45"><animate attributeName="cy" values="150;132;150" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.6;0.1" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="300" r="1.4" opacity="0.35"><animate attributeName="cy" values="300;286;300" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.08;0.5;0.08" dur="7s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <text class="sans" x="56" y="66" font-size="34" font-weight="700" fill="url(#nameGrad)" letter-spacing="-0.5">Abdelhadi Yahiaoui</text>
+    <text class="sans" x="56" y="94" font-size="14.5" fill="#94A3B8" letter-spacing="0.3">Backend &amp; ML Engineer &#183; AI &amp; Data Science @ ESI SBA</text>
+    <line x1="56" y1="109" x2="196" y2="109" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+    <line x1="56" y1="109" x2="196" y2="109" stroke="url(#barGrad)" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    <circle cy="109" r="2.6" fill="#22D3EE" filter="url(#glow)">
+      <animate attributeName="cx" values="56;196;56" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <g clip-path="url(#term)">
+      <rect x="56" y="128" width="520" height="186" fill="#080D18"/>
+      <rect x="56" y="128" width="520" height="28" fill="#0E1526"/>
+      <line x1="56" y1="156" x2="576" y2="156" stroke="#1B2438"/>
+      <circle cx="76" cy="142" r="3.4" fill="#F87171"/>
+      <circle cx="90" cy="142" r="3.4" fill="#FBBF24"/>
+      <circle cx="104" cy="142" r="3.4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text class="mono" x="126" y="146" font-size="10.5" fill="#64748B">abdelhadi@dev ~ %</text>
+
+      <text class="ln l1 mono" x="72" y="182" font-size="12.5" fill="#34D399">$ <tspan fill="#E6EDF3">whoami</tspan></text>
+      <text class="ln l2 mono" x="90" y="204" font-size="12.5" fill="#8B949E">abdelhadi — backend &amp; ml engineer</text>
+      <text class="ln l3 mono" x="72" y="226" font-size="12.5" fill="#34D399">$ <tspan fill="#E6EDF3">cat stack.txt</tspan></text>
+      <text class="ln l4 mono" x="90" y="248" font-size="12.5" fill="#22D3EE">c#/.net &#183; python/fastapi &#183; sql &#183; nosql</text>
+      <text class="ln l5 mono" x="72" y="270" font-size="12.5" fill="#34D399">$ <tspan fill="#E6EDF3">python -m app.serve --reload</tspan></text>
+      <text class="ln l6 mono" x="90" y="292" font-size="12.5" fill="#4ADE80">&#10003; api ready &#183; retrieval ready</text>
+      <g class="ln l6"><rect class="blink" x="300" y="281" width="7" height="13" fill="#22D3EE" opacity="0.9"/></g>
+    </g>
+    <rect x="56.5" y="128.5" width="519" height="185" rx="12" fill="none" stroke="#1F2A3F"/>
+
+    <g class="link">
+      <path id="bridge" d="M576 220 C 604 220 616 214 648 210"/>
+    </g>
+
+    <g>
+      <text class="mono" x="1140" y="118" font-size="9.5" fill="#475569" text-anchor="end" letter-spacing="1.4">INFERENCE GRAPH</text>
+      <line x1="642" y1="122" x2="700" y2="122" stroke="#1E293B" stroke-width="1"/>
+
+      <g class="gAB">
+        <path id="e12" d="M660 155 C736 155 796 185 870 185"/>
+        <path d="M660 155 C736 155 796 135 870 135"/>
+        <path d="M660 155 C736 155 796 235 870 235"/>
+        <path d="M660 155 C736 155 796 285 870 285"/>
+        <path d="M660 210 C736 210 796 135 870 135"/>
+        <path d="M660 210 C736 210 796 185 870 185"/>
+        <path d="M660 210 C736 210 796 235 870 235"/>
+        <path d="M660 210 C736 210 796 285 870 285"/>
+        <path d="M660 265 C736 265 796 135 870 135"/>
+        <path d="M660 265 C736 265 796 185 870 185"/>
+        <path id="e33" d="M660 265 C736 265 796 235 870 235"/>
+        <path d="M660 265 C736 265 796 285 870 285"/>
+      </g>
+      <g class="gBC">
+        <path d="M870 135 C942 135 1006 180 1084 180"/>
+        <path d="M870 135 C942 135 1006 240 1084 240"/>
+        <path d="M870 185 C942 185 1006 180 1084 180"/>
+        <path id="e22" d="M870 185 C942 185 1006 240 1084 240"/>
+        <path d="M870 235 C942 235 1006 180 1084 180"/>
+        <path d="M870 235 C942 235 1006 240 1084 240"/>
+        <path d="M870 285 C942 285 1006 180 1084 180"/>
+        <path d="M870 285 C942 285 1006 240 1084 240"/>
+      </g>
+
+      <g>
+        <circle cx="1084" cy="180" r="14" fill="#22D3EE" opacity="0.16"><animate attributeName="opacity" values="0.1;0.32;0.1" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+        <circle cx="1084" cy="240" r="14" fill="#22D3EE" opacity="0.16"><animate attributeName="opacity" values="0.1;0.32;0.1" dur="2.8s" begin="1.1s" repeatCount="indefinite"/></circle>
+      </g>
+
+      <g fill="#0B1220" stroke-width="2">
+        <circle r="6.5" cx="660" cy="155" stroke="#818CF8"><animate attributeName="r" values="6;7.4;6" dur="3.4s" repeatCount="indefinite"/></circle>
+        <circle r="6.5" cx="660" cy="210" stroke="#818CF8"><animate attributeName="r" values="6;7.4;6" dur="3.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+        <circle r="6.5" cx="660" cy="265" stroke="#818CF8"><animate attributeName="r" values="6;7.4;6" dur="3.4s" begin="1s" repeatCount="indefinite"/></circle>
+
+        <circle r="6.5" cx="870" cy="135" stroke="#A5B4FC"><animate attributeName="r" values="6;7.4;6" dur="3s" begin="0.2s" repeatCount="indefinite"/></circle>
+        <circle r="6.5" cx="870" cy="185" stroke="#A5B4FC"><animate attributeName="r" values="6;7.4;6" dur="3s" begin="0.7s" repeatCount="indefinite"/></circle>
+        <circle r="6.5" cx="870" cy="235" stroke="#A5B4FC"><animate attributeName="r" values="6;7.4;6" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+        <circle r="6.5" cx="870" cy="285" stroke="#A5B4FC"><animate attributeName="r" values="6;7.4;6" dur="3s" begin="1.7s" repeatCount="indefinite"/></circle>
+
+        <circle r="6.5" cx="1084" cy="180" stroke="#22D3EE" stroke-width="2.2"><animate attributeName="r" values="6.4;8;6.4" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+        <circle r="6.5" cx="1084" cy="240" stroke="#22D3EE" stroke-width="2.2"><animate attributeName="r" values="6.4;8;6.4" dur="2.8s" begin="1.1s" repeatCount="indefinite"/></circle>
+      </g>
+
+      <g fill="#22D3EE" filter="url(#glow)">
+        <circle cx="660" cy="155" r="2.2" fill="#A5B4FC"/>
+        <circle cx="660" cy="210" r="2.2" fill="#A5B4FC"/>
+        <circle cx="660" cy="265" r="2.2" fill="#A5B4FC"/>
+        <circle cx="870" cy="135" r="2.2"/>
+        <circle cx="870" cy="185" r="2.2"/>
+        <circle cx="870" cy="235" r="2.2"/>
+        <circle cx="870" cy="285" r="2.2"/>
+        <circle cx="1084" cy="180" r="2.6"/>
+        <circle cx="1084" cy="240" r="2.6"/>
+      </g>
+
+      <g fill="#22D3EE" filter="url(#glow)">
+        <circle r="2.8">
+          <animateMotion dur="2.6s" begin="0s" repeatCount="indefinite"><mpath xlink:href="#e12"/></animateMotion>
+        </circle>
+        <circle r="2.8">
+          <animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite"><mpath xlink:href="#e22"/></animateMotion>
+        </circle>
+        <circle r="2.8" fill="#A5B4FC">
+          <animateMotion dur="3s" begin="1.4s" repeatCount="indefinite"><mpath xlink:href="#e33"/></animateMotion>
+        </circle>
+        <circle r="2.4" fill="#4ADE80">
+          <animateMotion dur="3.2s" begin="0.3s" repeatCount="indefinite"><mpath xlink:href="#bridge"/></animateMotion>
+        </circle>
+      </g>
+
+      <g class="mono" font-size="9" fill="#475569" text-anchor="middle" letter-spacing="1.2">
+        <text x="660" y="312">INPUT</text>
+        <text x="870" y="312">HIDDEN</text>
+        <text x="1084" y="312">OUTPUT</text>
+      </g>
+    </g>
+
+    <rect x="0" y="336" width="1200" height="2" fill="#111A2C"/>
+    <rect x="-240" y="336" width="240" height="2" fill="url(#sweep)">
+      <animate attributeName="x" values="-240;1200" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="none" stroke="#1F2937" stroke-width="1.5"/>
+</svg>
