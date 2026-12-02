@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="ttl2 dsc2">
+  <title id="ttl2">Request lifecycle</title>
+  <desc id="dsc2">Animated diagram: a request travels from client to API, service and data layer, then returns as a response.</desc>
+
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="60%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#0B1224"/>
+    </linearGradient>
+    <linearGradient id="edge2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="grid2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <filter id="glow2" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="card2">
+      <rect x="1" y="1" width="1198" height="298" rx="20"/>
+    </clipPath>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4ADE80" opacity="0.7"/>
+    </marker>
+
+    <style>
+      @keyframes dash2 { to { stroke-dashoffset: -40 } }
+      .conn { stroke: #5A6A8C; stroke-width: 1.3; stroke-dasharray: 4 8; fill: none; animation: dash2 2.6s linear infinite }
+      .ret { stroke: #34D399; stroke-width: 1.2; stroke-dasharray: 3 9; fill: none; opacity: 0.55; animation: dash2 3.4s linear infinite }
+      .mono2 { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace }
+      .sans2 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card2)">
+    <rect x="1" y="1" width="1198" height="298" fill="url(#bg2)"/>
+    <rect x="1" y="1" width="1198" height="298" fill="url(#grid2)"/>
+
+    <text class="mono2" x="40" y="46" font-size="10" fill="#475569" letter-spacing="2">REQUEST LIFECYCLE</text>
+    <text class="mono2" x="1160" y="46" font-size="10" fill="#475569" letter-spacing="1.4" text-anchor="end">IDEMPOTENT &#183; RETRIED &#183; TRACED</text>
+
+    <line x1="40" y1="60" x2="1160" y2="60" stroke="#16202F" stroke-width="1"/>
+
+    <g class="mono2">
+      <text x="60" y="104" font-size="9.5" fill="#64748B" letter-spacing="1.6">CLIENT</text>
+      <text x="360" y="104" font-size="9.5" fill="#64748B" letter-spacing="1.6">API</text>
+      <text x="660" y="104" font-size="9.5" fill="#64748B" letter-spacing="1.6">SERVICE</text>
+      <text x="960" y="104" font-size="9.5" fill="#64748B" letter-spacing="1.6">DATA</text>
+    </g>
+
+    <g fill="#0A1120" stroke="#25324A" stroke-width="1.3">
+      <rect x="60" y="118" width="200" height="70" rx="12"/>
+      <rect x="360" y="118" width="200" height="70" rx="12"/>
+      <rect x="660" y="118" width="200" height="70" rx="12"/>
+      <rect x="960" y="118" width="200" height="70" rx="12"/>
+    </g>
+
+    <g stroke-width="2" stroke-linecap="round" opacity="0.9">
+      <line x1="60" y1="119" x2="260" y2="119" stroke="#6366F1">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="4s" begin="0s" repeatCount="indefinite"/>
+      </line>
+      <line x1="360" y1="119" x2="560" y2="119" stroke="#7C8CF8">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="4s" begin="0.5s" repeatCount="indefinite"/>
+      </line>
+      <line x1="660" y1="119" x2="860" y2="119" stroke="#A5B4FC">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="4s" begin="1s" repeatCount="indefinite"/>
+      </line>
+      <line x1="960" y1="119" x2="1160" y2="119" stroke="#22D3EE">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="4s" begin="1.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+
+    <g class="mono2" font-size="12" fill="#C9D1D9">
+      <text x="80" y="148">browser / app</text>
+      <text x="80" y="170" font-size="10" fill="#64748B">POST /v1/query</text>
+
+      <text x="380" y="148">FastAPI &#183; .NET</text>
+      <text x="380" y="170" font-size="10" fill="#64748B">auth &#183; validate</text>
+
+      <text x="680" y="148">domain logic</text>
+      <text x="680" y="170" font-size="10" fill="#64748B">SOLID &#183; patterns</text>
+
+      <text x="980" y="148">SQL &#183; NoSQL</text>
+      <text x="980" y="170" font-size="10" fill="#64748B">indexed reads</text>
+    </g>
+
+    <g class="conn">
+      <path d="M260 153 H360"/>
+      <path d="M560 153 H660"/>
+      <path d="M860 153 H960"/>
+    </g>
+
+    <g fill="#22D3EE" filter="url(#glow2)">
+      <circle cx="260" cy="153" r="3">
+        <animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" path="M260 153 H360"/>
+      </circle>
+      <circle cx="260" cy="153" r="3">
+        <animateMotion dur="1.6s" begin="0.55s" repeatCount="indefinite" path="M260 153 H360"/>
+      </circle>
+      <circle cx="560" cy="153" r="3">
+        <animateMotion dur="1.6s" begin="0.3s" repeatCount="indefinite" path="M560 153 H660"/>
+      </circle>
+      <circle cx="560" cy="153" r="3">
+        <animateMotion dur="1.6s" begin="0.85s" repeatCount="indefinite" path="M560 153 H660"/>
+      </circle>
+      <circle cx="860" cy="153" r="3">
+        <animateMotion dur="1.6s" begin="0.6s" repeatCount="indefinite" path="M860 153 H960"/>
+      </circle>
+      <circle cx="860" cy="153" r="3">
+        <animateMotion dur="1.6s" begin="1.15s" repeatCount="indefinite" path="M860 153 H960"/>
+      </circle>
+    </g>
+
+    <path class="ret" d="M1060 188 V236 Q1060 246 1050 246 H170 Q160 246 160 236 V192" marker-end="url(#arrow)"/>
+
+    <g fill="#4ADE80" filter="url(#glow2)">
+      <circle cx="1060" cy="188" r="3">
+        <animateMotion dur="3.4s" begin="0.4s" repeatCount="indefinite"
+          path="M1060 188 V236 Q1060 246 1050 246 H170 Q160 246 160 236 V192"/>
+      </circle>
+    </g>
+
+    <g class="mono2" font-size="9.5" fill="#34D399" opacity="0.9">
+      <text x="600" y="262" text-anchor="middle" letter-spacing="1.4">200 OK &#183; cached &#183; traced</text>
+    </g>
+
+    <text class="mono2" x="40" y="282" font-size="9" fill="#334155" letter-spacing="1.2">layered architecture &#183; one responsibility per box</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="none" stroke="#1F2937" stroke-width="1.5"/>
+</svg>

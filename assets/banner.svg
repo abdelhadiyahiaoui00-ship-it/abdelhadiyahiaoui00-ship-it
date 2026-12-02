@@ -193,16 +193,16 @@
       </g>
 
       <g fill="#22D3EE" filter="url(#glow)">
-        <circle r="2.8">
+        <circle cx="660" cy="155" r="2.8">
           <animateMotion dur="2.6s" begin="0s" repeatCount="indefinite"><mpath xlink:href="#e12"/></animateMotion>
         </circle>
-        <circle r="2.8">
+        <circle cx="870" cy="185" r="2.8">
           <animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite"><mpath xlink:href="#e22"/></animateMotion>
         </circle>
-        <circle r="2.8" fill="#A5B4FC">
+        <circle cx="660" cy="265" r="2.8" fill="#A5B4FC">
           <animateMotion dur="3s" begin="1.4s" repeatCount="indefinite"><mpath xlink:href="#e33"/></animateMotion>
         </circle>
-        <circle r="2.4" fill="#4ADE80">
+        <circle cx="576" cy="220" r="2.4" fill="#4ADE80">
           <animateMotion dur="3.2s" begin="0.3s" repeatCount="indefinite"><mpath xlink:href="#bridge"/></animateMotion>
         </circle>
       </g>

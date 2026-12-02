@@ -38,6 +38,12 @@ I build backends that stay maintainable — clear domain models, layered archite
 
 ## <samp>architecture</samp>
 
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/main/assets/flow.svg" alt="Request lifecycle" />
+
+</div>
+
 | Concern | How I handle it |
 | :-- | :-- |
 | **Structure** | Layered / clean architecture — controllers, services, repositories, domain isolated from infrastructure |
@@ -94,20 +100,11 @@ I build backends that stay maintainable — clear domain models, layered archite
 
 <div align="center">
 
-<img width="92%" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/main/profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" />
-
-<details>
-<summary><b>Contribution snake</b></summary>
-
-<br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/output/github-contribution-grid-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/output/github-contribution-grid-snake.svg" />
 </picture>
-
-</details>
 
 </div>
 
