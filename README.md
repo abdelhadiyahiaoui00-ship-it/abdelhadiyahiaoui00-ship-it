@@ -1,4 +1,4 @@
-<img width="100%" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/main/assets/banner.svg" alt="Abdelhadi Yahiaoui — Backend &amp; ML Engineer" />
+<img width="100%" src="https://raw.githubusercontent.com/abdelhadiyahiaoui00-ship-it/abdelhadiyahiaoui00-ship-it/main/assets/banner.svg?v=2" alt="Abdelhadi Yahiaoui — Backend &amp; ML Engineer" />
 
 <div align="center">
 
